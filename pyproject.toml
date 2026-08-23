@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-replay"
+version = "0.1.0"
+description = "Record MCP traffic and replay it to catch behavioral regressions between server versions."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Shriram Kris Vasudevan" }]
+keywords = ["mcp", "model-context-protocol", "testing", "regression", "record-replay", "agents"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Software Development :: Testing",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/shriramkv/mcp-replay"
+Issues = "https://github.com/shriramkv/mcp-replay/issues"
+
+[project.scripts]
+mcp-replay = "mcp_replay.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mcp_replay*"]
